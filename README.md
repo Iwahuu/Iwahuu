@@ -8,7 +8,7 @@
        ..####:..:##########:.       Focus: Bukkit Plugins
     .#########################.     Stack: Java, CSS, Python, JavaScript, Lua
   .######'   :####:    `#######.    Frontend: CSS, HTML
- #####:     .#####'      :#####:    Website: milkkit.github.io
+ #####:     .#####'      :#####:    Website: milkkit.github.io/rss
  #####:   .:#####:      .######'    
  `######.#######'     .#######'     
    `###########'   ..#######'       
