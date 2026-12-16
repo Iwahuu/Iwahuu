@@ -9,7 +9,7 @@
     .#########################.     Stack: Java, CSS, Python, JavaScript, Lua
   .######'   :####:    `#######.    Frontend: CSS, HTML
  #####:     .#####'      :#####:    Website: milkkit.github.io/rss
- #####:   .:#####:      .######'    
+ #####:   .:#####:      .######'    I help developing KaguraLinux too!
  `######.#######'     .#######'     
    `###########'   ..#######'       
      `#######'   `#######'          
