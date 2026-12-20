@@ -1,1 +1,1 @@
-![LOGO](https://github.com/netIwahu/netIwahu/blob/main/lol.png)
+![LOGO](https://github.com/netIwahu/netIwahu/blob/main/icon.png)
