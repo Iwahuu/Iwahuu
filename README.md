@@ -1,4 +1,4 @@
-<img src="https://github.com/netIwahu/netIwahu/blob/main/icon.png" height="100px">
+<img src="https://github.com/netIwahu/netIwahu/blob/main/icon.png" height="300px">
 
 ## About Me
 I'm a Software Developer that interested in Minecraft Bukkit Plugins, Linux systems, open-source.
