@@ -15,7 +15,7 @@
 I'm a software developer focused on legacy Minecraft server internals, custom plugins, and lightweight system tooling. I love digging into older Minecraft versions and building optimized solutions from scratch.
 
 - Currently working on **Milkkit** (custom server software & plugin board for legacy Minecraft versions) and contributing to **KaguraLinux** (`kaguralinux.com.tr`).
-- Experienced with Java, Python, Bukkit/Spigot APIs, server performance tuning, and web development.
+- Experienced with Java, Python, JavaScript, PHP, Bukkit/Spigot APIs, server performance tuning, and web development.
 - Always experimenting with Linux environments, automation, and retro console modding on the side.
 
 ---
@@ -35,6 +35,10 @@ I'm a software developer focused on legacy Minecraft server internals, custom pl
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipse&logoColor=white" alt="Eclipse" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
