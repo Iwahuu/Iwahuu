@@ -3,7 +3,7 @@
   <p><b>Software Developer • Minecraft Plugin & Server Software Creator</b></p>
 
   <p>
-    <a href="https://github.com/netIwahu"><img src="https://img.shields.io/badge/GitHub-netIwahu-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+    <a href="https://github.com/Iwahuu"><img src="https://img.shields.io/badge/GitHub-Iwahuu-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
     <a href="https://kaguralinux.com.tr"><img src="https://img.shields.io/badge/OS-KaguraLinux-2b5b84?style=for-the-badge&logo=linux" alt="KaguraLinux" /></a>
   </p>
 </div>
@@ -24,9 +24,9 @@ I'm a software developer focused on legacy Minecraft server internals, custom pl
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **[Milkkit](https://github.com/netIwahu)** | Custom server software (`CraftMilkkit`) and plugin ecosystem built for legacy Minecraft versions (`< 1.7.10 / 1.8`). | `Java` `Minecraft Internals` |
-| **[KaguraLinux](https://github.com/Hazeyn0644/KaguraLinux)** | Lightweight Debian-based Linux distribution featuring a classic 90s desktop aesthetic and custom system utilities. | `Linux` `Python` `Shell` |
-| **[Iwahu's Knockback Changer](https://github.com/netIwahu)** | Lightweight plugin for fine-tuning and customizing player knockback mechanics. | `Java` `Bukkit API` |
+| **[Milkkit](https://github.com/Iwahuu)** | Custom server software (`CraftMilkkit`) and plugin ecosystem built for legacy Minecraft versions (`< 1.7.10 / 1.8`). | `Java` `Minecraft Internals` |
+| **[KaguraLinux](https://github.com/Hazeyn0644/Iwahuu)** | Lightweight Debian-based Linux distribution featuring a classic 90s desktop aesthetic and custom system utilities. | `Linux` `Python` `Shell` |
+| **[Iwahu's Knockback Changer](https://github.com/Iwahuu)** | Lightweight plugin for fine-tuning and customizing player knockback mechanics. | `Java` `Bukkit API` |
 
 ---
 
@@ -51,8 +51,8 @@ I'm a software developer focused on legacy Minecraft server internals, custom pl
 ### GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=netIwahu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netIwahu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Iwahuu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iwahuu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
