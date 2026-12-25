@@ -48,13 +48,6 @@ I'm a software developer focused on legacy Minecraft server internals, custom pl
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Iwahuu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iwahuu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
 ---
 
 <div align="center">
